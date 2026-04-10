@@ -1,0 +1,36 @@
+#name: foobar1
+#id: 'ari:cloud:compass:28f1afde-e539-4018-859c-d642fd83a00c:component/c6816ce4-51d3-402a-97ba-b3e865971a0b/ce5daea9-f985-4e1a-b7c0-483d72087b53'
+#slug: foobar1
+description: null
+configVersion: 1
+typeId: SERVICE
+ownerId: 'ari:cloud:identity::team/3690b539-446a-4b7a-81c4-4ed90556043e'
+fields:
+  tier: 4
+  isMonorepoProject: false
+#links:
+#  - name: null
+ #   type: REPOSITORY
+ #   url: 'https://bitbucket.org/audit1012/foobar1'
+  - name: jira
+    type: PROJECT
+    url: 'https://bbcpractice-migration.atlassian.net/jira/software/c/projects/AUTO'
+#relationships:
+#  DEPENDS_ON:
+#    - ari:cloud:compass:28f1afde-e539-4018-859c-d642fd83a00c:component/c6816ce4-51d3-402a-97ba-b3e865971a0b/d5df913d-c195-4a1e-895e-4ee5a21f9ddd
+labels:
+  - github-auto-import
+customFields:
+  - name: ComponentName
+    type: text
+    value: foobar1-bbs
+  - name: Impacteduser
+    type: text
+    value: admin
+  - name: Zero downtime
+    type: boolean
+    value: false
+
+
+# Learn more about formatting compass.yml:
+# https://go.atlassian.com/compass-yml-format
